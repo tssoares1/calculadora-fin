@@ -18,6 +18,7 @@ public class CalculatorController {
     @PostMapping
     public CalculationResponse calculate(@Valid @RequestBody CalculationRequest request) {
         BigDecimal a = request.getA();
+        System.out.println("chegou no back");
         BigDecimal b = request.getB();
         String operation = request.getOperation().trim().toUpperCase();
 
